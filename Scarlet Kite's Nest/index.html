@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>万事屋 Scarlet Kite's Nest</title>
+    <meta name="description" content="红鸢万事屋 Scarlet Kite's Nest——有事请前台咨询最可爱的看板娘芙蕾小姐">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=ZCOOL+QingKe+HuangYou&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== 顶部导航 ===== -->
+    <header class="site-header" id="siteHeader">
+        <nav class="nav container">
+            <a href="#home" class="logo" data-page="home">
+                <svg class="logo-kite" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 1.8 20.2 12 12 22.2 3.8 12Z" fill="currentColor"/>
+                    <path d="M5 19.5c.4-2 2-3.2 3.4-4.6M4.6 21.5c1.8-1 3-2.6 3.6-4.6" stroke="currentColor" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                </svg>
+                <span class="logo-brand">
+                    <span class="logo-text">红鸢<em>万事屋</em></span>
+                    <span class="logo-en">Scarlet Kite's Nest</span>
+                </span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a class="nav-link active" data-page="home">首页</a></li>
+                <li><a class="nav-link" data-page="server">MC 服务器</a></li>
+                <li><a class="nav-link" data-page="mascot">芙蕾</a></li>
+                <li><a class="nav-link" data-page="events">社群动态</a></li>
+                <li><a class="nav-link" data-page="join">立即加入</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===== 首页 ===== -->
+        <section class="page active" id="page-home">
+            <div class="hero">
+                <div class="hero-orb orb-1"></div>
+                <div class="hero-orb orb-2"></div>
+                <div class="hero-content container">
+                    <p class="hero-badge"><span class="spark">✦</span> ACGN × Memes × Club <span class="spark">✦</span></p>
+                    <h1 class="hero-title">红鸢<em>万事屋</em></h1>
+                    <p class="hero-en">Scarlet Kite's Nest</p>
+                    <p class="hero-sub">一群热爱网络的伙伴聚在此——<br>
+                        生活摸鱼、下本开荒、闲聊吹水，这里是我们共同的<b>第二个家</b>。</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" data-page="join">加入我们</button>
+                        <button class="btn btn-ghost" data-page="server">探访服务器</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-num" data-count="20">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">同好成员</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num" data-count="0">0</span><span class="stat-unit">/15</span>
+                            <span class="stat-label">服务器在线</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num" data-count="6">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">社龄</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container section">
+                <div class="section-head">
+                    <span class="section-tag">ABOUT US</span>
+                    <h2 class="section-title">为什么是「红鸢」？</h2>
+                    <p class="section-desc">红鸢——天空中的绯色鷙鸟，自由而热烈，不被地理空间束缚。</p>
+                </div>
+                <div class="feature-grid">
+                        <article class="card feature-card" data-page="join">
+                        <div class="feature-icon" style="--i:1">💬</div>
+                        <h3>热闹的群聊</h3>
+                        <p>从动画游戏到生活琐事，24h总有在线的人。</p>
+                        <span class="card-link">加入群聊 →</span>
+                    </article>
+                    <article class="card feature-card" data-page="server">
+                        <div class="feature-icon" style="--i:0">⛏️</div>
+                        <h3>独立 MC 服务器</h3>
+                        <p>长期开设的自主服务器和短期开设的整合包服并存，为我们的网上生活提供更多乐趣</p>
+                        <span class="card-link">前往了解 →</span>
+                    </article>
+
+                    <article class="card feature-card" data-page="mascot">
+                        <div class="feature-icon" style="--i:2">🌸</div>
+                        <h3>原创看板娘 · 芙蕾</h3>
+                        <p>我们的原创看板娘「芙蕾」，会微笑、会吐槽、会陪你一起守到深夜的少女。</p>
+                        <span class="card-link">认识芙蕾 →</span>
+                    </article>
+                </div>
+            </div>
+
+            <div class="container section">
+                <div class="banner card">
+                    <div class="banner-text">
+                        <h3>欢迎回家 🏠</h3>
+                        <p>来的都是客，全凭嘴一张。相逢开口笑，过后不思量</p>
+                    </div>
+                    <button class="btn btn-primary" data-page="join">加入看看</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MC 服务器 ===== -->
+        <section class="page" id="page-server">
+            <div class="container section page-head">
+                <span class="section-tag">MINECRAFT SERVER</span>
+                <h2 class="section-title">MC 服务器</h2>
+                <p class="section-desc">我们自己的服务器，坚决防止被别人卡脖子！</p>
+            </div>
+
+            <div class="container">
+                <div class="server-status card">
+                    <div class="status-left">
+                        <div class="status-pill">
+                            <span class="status-dot" id="statusDot"></span>
+                            <span id="statusText">正在检测…</span>
+                        </div>
+                        <div class="ip-box">
+                            <code id="serverIp">frp-use.com:52242</code>
+                            <button class="copy-btn" data-copy="frp-use.com:52242">复制 IP</button>
+                        </div>
+                        <div class="status-meta">
+                            <span>版本 <b id="serverVersion">1.20.1</b></span>
+                            <span>在线 <b id="serverPlayers">--</b></span>
+                            <span>类型 <b>生存 · 轻量 · 长期运行</b></span>
+                        </div>
+                    </div>
+                    <div class="status-right">
+                        <div class="big-online">
+                            <span class="big-num" id="bigPlayers">--</span>
+                            <span class="big-label">当前在线</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container section">
+                <div class="section-head">
+                    <span class="section-tag">GAMEPLAY</span>
+                    <h2 class="section-title">玩法特色</h2>
+                </div>
+                <div class="mini-grid">
+                    <article class="card mini-card"><div class="mini-icon">🏗️</div><h4>原味生存</h4><p>纯净生存服，共享家园，为自己的地盘逐渐添加人文气息。</p></article>
+                    <article class="card mini-card"><div class="mini-icon">🏰</div><h4>群聊接通</h4><p>游戏内无缝衔接QQ群聊，随时聊天吹水</p></article>
+                    <article class="card mini-card"><div class="mini-icon">🎮</div><h4>挂机</h4><p>优质美术设计，闲暇时也不妨上线看看</p></article>
+                    <article class="card mini-card"><div class="mini-icon">🎉</div><h4>整合包体验</h4><p>第一时间体验到最新最热整合包</p></article>
+                </div>
+            </div>
+
+            <div class="container section">
+                <div class="section-head">
+                    <span class="section-tag">GALLERY</span>
+                    <h2 class="section-title">场景图鉴</h2>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item card" style="--g:0">
+                        <img src="images/MineCraft/MineCraft_pic1.jpg" alt="海盗湾">
+                        <span>海盗湾</span>
+                    </div>
+                    <div class="gallery-item card" style="--g:1">
+                        <img src="images/MineCraft/MineCraft_pic2.jpg" alt="同福客栈">
+                        <span>同福客栈</span>
+                    </div>
+                    <div class="gallery-item card" style="--g:2"><span>建设中</span></div>
+                    <div class="gallery-item card" style="--g:3"><span>建设中</span></div>
+                </div>
+            </div>
+
+            <div class="container section">
+                <div class="steps card">
+                    <h3 class="steps-title">三步进入服务器</h3>
+                    <ol class="steps-list">
+                        <li><b>01</b> 复制上方服务器地址</li>
+                        <li><b>02</b> 在 Minecraft 中「多人游戏」→「添加服务器」粘贴地址</li>
+                        <li><b>03</b> 加入群聊随时获取我们的帮助!</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 看板娘 · 芙蕾 ===== -->
+        <section class="page" id="page-mascot">
+            <div class="container section page-head">
+                <span class="section-tag">MASCOT</span>
+                <h2 class="section-title">芙蕾</h2>
+                <p class="section-desc">红鸢万事屋的原创看板娘，欢迎认识这位元气满满的少女。</p>
+            </div>
+
+            <div class="mascot-layout container">
+                <div class="mascot-art card">
+                    <!-- 有正式立绘后，将下方占位 div 替换为：
+                         <img src="images/fulei.png" alt="芙蕾立绘" class="mascot-img"> -->
+                    <div class="mascot-placeholder">
+                        <svg class="kite-big" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 1.8 20.2 12 12 22.2 3.8 12Z" fill="currentColor"/>
+                            <path d="M5 19.5c.4-2 2-3.2 3.4-4.6M4.6 21.5c1.8-1 3-2.6 3.6-4.6" stroke="currentColor" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                        </svg>
+                        <p class="ph-main">芙蕾 · 立绘占位</p>
+                        <p class="ph-sub">将立绘放到 <code>images/fulei.png</code> 即可展示</p>
+                    </div>
+                </div>
+
+                <div class="mascot-info card">
+                    <h3 class="mascot-name">芙蕾 <span class="en">FUREI</span></h3>
+                    <p class="mascot-quote">「今晚也一起守到月亮先生落下去吧？——骗你的，早点休息哦。」</p>
+                    <ul class="profile-list">
+                        <li><span>生日</span><b>7 月 27 日</b></li>
+                        <li><span>身高</span><b>152 cm</b></li>
+                        <li><span>性格</span><b>元气 · 波奇 · 妈妈系</b></li>
+                        <li><span>喜欢</span><b>甜点、温和午后、肉</b></li>
+                        <li><span>讨厌</span><b>梅雨、长不大、独自一人</b></li>
+                        <li><span>身份</span><b>万事屋唯一指定看板娘 & 管理员</b></li>
+                    </ul>
+                    <div class="mascot-tags">
+                        <span class="tag">元气</span><span class="tag">慈爱</span><span class="tag">妈妈</span>
+                        <span class="tag">女儿</span><span class="tag">团宠</span>
+                    </div>
+                    <p class="mascot-story">
+                        芙蕾于 2020 年秋诞生，是万事屋成员们共同设计的原创角色。<br />
+                        万事屋的生活很幸福，仿佛年幼的辛酸遭遇是一场梦，但偶尔看见街头小孩和父母一起出游闲逛，又常常让她陷入沉默......
+                        回过神来，万事屋又响起她「好好吃饭」「早睡早起」的叮嘱声。
+                    </p>
+                    <div class="palette">
+                        <span class="swatch" style="--c:#9D2F2F" title="发色 · 绯红"></span>
+                        <span class="swatch" style="--c:#DB8B70" title="瞳色 · 陶橙"></span>
+                        <span class="swatch" style="--c:#BAA6A6" title="点缀 · 暖灰"></span>
+                        <span class="swatch" style="--c:#A9586B" title="裙摆 · 豆沙"></span>
+                        <span class="swatch" style="--c:#7A2424" title="发带 · 深绯"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 社群动态 ===== -->
+        <section class="page" id="page-events">
+            <div class="container section page-head">
+                <span class="section-tag">ACTIVITIES</span>
+                <h2 class="section-title">社群动态</h2>
+                <p class="section-desc">我们的大事件与固定活动，记录万事屋的每一次更迭。</p>
+            </div>
+
+            <div class="container section">
+                <div class="timeline">
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-card card">
+                            <span class="tl-date">2026 · 春</span>
+                            <h4>网站发布,芙蕾形象确立</h4>
+                            <p>初版「红鸢万事屋」网站正式上线；正式确立「芙蕾」基本形象以及人设背景</p>
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-card card">
+                            <span class="tl-date">2025 · 春</span>
+                            <h4>更名红鸢万事屋</h4>
+                            <p>抛弃原傻子望天名称，正式更名为「红鸢万事屋」</p>
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-card card">
+                            <span class="tl-date">2024 · 夏</span>
+                            <h4>服务器创立</h4>
+                            <p>以脆骨症为载体，第一次开设群MineCraft服务器，并延续服务器项目至今</p>
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-card card">
+                            <span class="tl-date">2020 · 夏</span>
+                            <h4>芙蕾诞生</h4>
+                            <p>「芙蕾」角色被初次提出，初期仅搭载基础聊天模块与小游戏功能</p>
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-card card">
+                            <span class="tl-date">2020 · 春</span>
+                            <h4>万事屋创立</h4>
+                            <p>三五好友为了一起听歌，一拍即合，创建「来者可是，傻子望天」，即万事屋前身。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container section">
+                <div class="section-head">
+                    <span class="section-tag">REGULAR</span>
+                    <h2 class="section-title">活动</h2>
+                </div>
+                <div class="mini-grid">
+                    <article class="card mini-card"><div class="mini-icon">🎮</div><h4>一起玩</h4><p>不定期尖塔/MC/以撒等小游戏联机</p></article>
+                    <article class="card mini-card"><div class="mini-icon">😽</div><h4>Memes分享</h4><p>日常memes分享，深耕互联网一线memes搬运</p></article>
+                    <article class="card mini-card"><div class="mini-icon">🤝</div><h4>聊天吹水</h4><p>生活日常，怪异话题讨论</p></article>
+                    <article class="card mini-card"><div class="mini-icon">🎁</div><h4>回馈企划</h4><p>以数年为单位，为活跃的噶人们发放小礼物</p></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 加入我们 ===== -->
+        <section class="page" id="page-join">
+            <div class="container section page-head">
+                <span class="section-tag">JOIN US</span>
+                <h2 class="section-title">加入我们</h2>
+                <p class="section-desc">相信的心就是你的魔法⭐</p>
+            </div>
+
+            <div class="container">
+                <div class="join-card card">
+                    <div class="join-qr"><img src="images/Nest_pic.png" alt="红鸢万事屋" class="join-qr-img"></div>
+                    <div class="join-info">
+                        <h3>红鸢万事屋 <span class="en">SCARLET KITE'S NEST</span></h3>
+                        <p>但愿能为你的生活增添一些乐趣</p>
+                        <div class="ip-box">
+                            <code id="qqGroup">1036920805</code>
+                            <button class="copy-btn" data-copy="123456789">复制群号</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container section">
+                <div class="section-head">
+                    <span class="section-tag">HOW TO</span>
+                    <h2 class="section-title">如何加入？</h2>
+                </div>
+                <div class="steps card">
+                    <ol class="steps-list">
+                        <li><b>01</b> 复制上方群号，在 QQ 中搜索并申请加入</li>
+                        <li><b>02</b> 在群里打个招呼，我们会按你需求提供专属群头衔</li>
+                        <li><b>03</b> 想要进服？自主下载群内整合包，立即入住！</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="container section">
+                <div class="section-head">
+                    <span class="section-tag">RULES</span>
+                    <h2 class="section-title">我们的规则</h2>
+                </div>
+                <ul class="rules card">
+                    <li>🔹 第一，善待我们最最最最可爱的看板娘芙蕾</li>
+                    <li>🔹 第二，完全自由讨论和攻击，绝不做任何捂嘴行为</li>
+                    <li>🔹 第三，绝对裁判的公正漂亮，裁判机器人蜻蜓队长前来报到（bushi</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-text">红鸢<em>万事屋</em></span>
+                <span class="footer-en">Scarlet Kite's Nest</span>
+                <p>ACGN · Memes · Club —— 为昏暗的生活添一盏灯。</p>
+            </div>
+            <ul class="footer-links">
+                <li><a data-page="home">首页</a></li>
+                <li><a data-page="server">MC 服务器</a></li>
+                <li><a data-page="mascot">芙蕾</a></li>
+                <li><a data-page="events">社群动态</a></li>
+                <li><a data-page="join">立即加入</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2020–2026 红鸢万事屋 Scarlet Kite's Nest</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
